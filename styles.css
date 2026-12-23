@@ -115,8 +115,8 @@ a:hover{color:var(--accent-dark);text-decoration:underline}
 
 /* --- Analytics heading -------------------------------------------------- */
 
-.analytics-head{background:#fff;text-align:center;padding:25px 0 0}
-.analytics-head h2{margin:25px 0}
+.analytics-head{background:#fff;text-align:center;padding:25px 0}
+.analytics-head h2{margin:25px 0 0}
 
 /* --- Three analytics columns -------------------------------------------- */
 
